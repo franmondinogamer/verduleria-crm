@@ -1,0 +1,11 @@
+{
+  "name": "Mi Verdulería CRM",
+  "short_name": "Verdulería",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#16a34a",
+  "icons": [
+    { "src": "/icon.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
